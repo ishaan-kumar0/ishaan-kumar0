@@ -9,7 +9,7 @@ I'm developing [CircuitGen](https://github.com/ishaan-kumar0/circuitgen), an ope
 
 [Repo](https://github.com/git-ishaan-kumar/circuitgen) · [Docs](https://ishaan-kumar0.github.io/circuitgen/) · [PyPI](https://pypi.org/project/circuitgen/)
 
-### Other projects
+### Older projects
 
 - [Sixty Second News](https://github.com/ishaan-kumar0/sixty-second-news) - A news app for browsing summarized headlines by topic.
 - [Notes to Flashcards](https://github.com/ishaan-kumar0/notes-to-flashcards) - An AI-powered tool that converts notes and documents into exportable flashcards.
