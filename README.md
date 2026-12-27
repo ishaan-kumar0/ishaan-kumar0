@@ -16,6 +16,6 @@ I'm developing [CircuitGen](https://github.com/ishaan-kumar0/circuitgen), an ope
 
 ### Find me elsewhere
 
-- **Bluesky:** [@git-ishaan-kumar.github.io](https://bsky.app/profile/git-ishaan-kumar.github.io) (Feel free to DM me)
+- **Bluesky:** [@ishaan-kumar0.bsky.social](https://bsky.app/profile/ishaan-kumar0.bsky.social) (Feel free to DM me)
 - **YouTube:** [@ishaan.kumar0](https://www.youtube.com/@ishaan.kumar0)
 - **GitHub:** [@ishaan-kumar0](https://github.com/ishaan-kumar0)
