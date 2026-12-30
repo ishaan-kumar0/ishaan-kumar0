@@ -1,7 +1,7 @@
 
 # Hey, I'm Ishaan 👋
 
-I'm a student and programmer interested in computer science, AI, and machine learning.
+I'm a student programmer interested in computer science, AI, and machine learning.
 
 ### Currently working on
 
